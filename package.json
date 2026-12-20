@@ -1,0 +1,10 @@
+{
+  "name": "aotr-values-bot",
+  "version": "1.0.0",
+  "description": "Bot de Discord con los values de Attack on Titan: Revolution (aotrevolution.com/values)",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "license": "ISC",
+  "dependencies": { "discord.js": "^14.26.4" }
+}
